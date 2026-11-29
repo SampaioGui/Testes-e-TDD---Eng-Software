@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module cadastro_clientes.repositorio</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="cadastro_clientes.html" class="white">cadastro_clientes</a>.repositorio</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:/home/claude/cadastro-clientes/cadastro_clientes/repositorio.py">/home/claude/cadastro-clientes/cadastro_clientes/repositorio.py</a></td></tr></table>
+    <p><span class="code">Armazenamento&nbsp;em&nbsp;memória&nbsp;dos&nbsp;clientes.</span></p>
+<p>
+<table class="section">
+<tr class="decor index-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Classes</strong></td></tr>
+    
+<tr><td class="decor index-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl>
+<dt class="heading-text"><a href="builtins.html#object">builtins.object</a>
+</dt><dd>
+<dl>
+<dt class="heading-text"><a href="cadastro_clientes.repositorio.html#RepositorioMemoria">RepositorioMemoria</a>
+</dt></dl>
+</dd>
+</dl>
+ <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="RepositorioMemoria">class <strong>RepositorioMemoria</strong></a>(<a href="builtins.html#object">builtins.object</a>)</td></tr>
+    
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code">Guarda&nbsp;clientes&nbsp;em&nbsp;um&nbsp;dicionário&nbsp;e&nbsp;gera&nbsp;identificadores&nbsp;sequenciais.<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn">Methods defined here:<br>
+<dl><dt><a name="RepositorioMemoria-__init__"><strong>__init__</strong></a>(self)</dt><dd><span class="code">Initialize&nbsp;self.&nbsp;&nbsp;See&nbsp;help(type(self))&nbsp;for&nbsp;accurate&nbsp;signature.</span></dd></dl>
+
+<dl><dt><a name="RepositorioMemoria-buscar"><strong>buscar</strong></a>(self, id_cliente)</dt><dd><span class="code">Retorna&nbsp;o&nbsp;cliente&nbsp;ou&nbsp;levanta&nbsp;``ClienteNaoEncontradoError``.</span></dd></dl>
+
+<dl><dt><a name="RepositorioMemoria-excluir"><strong>excluir</strong></a>(self, id_cliente)</dt><dd><span class="code">Remove&nbsp;o&nbsp;cliente&nbsp;ou&nbsp;levanta&nbsp;``ClienteNaoEncontradoError``.</span></dd></dl>
+
+<dl><dt><a name="RepositorioMemoria-existe_cpf"><strong>existe_cpf</strong></a>(self, cpf, ignorar_id=None)</dt><dd><span class="code">Informa&nbsp;se&nbsp;algum&nbsp;cliente&nbsp;(exceto&nbsp;``ignorar_id``)&nbsp;possui&nbsp;o&nbsp;CPF.</span></dd></dl>
+
+<dl><dt><a name="RepositorioMemoria-proximo_id"><strong>proximo_id</strong></a>(self)</dt><dd><span class="code">Reserva&nbsp;e&nbsp;retorna&nbsp;o&nbsp;próximo&nbsp;identificador&nbsp;(nunca&nbsp;é&nbsp;reutilizado).</span></dd></dl>
+
+<dl><dt><a name="RepositorioMemoria-salvar"><strong>salvar</strong></a>(self, cliente)</dt><dd><span class="code">Insere&nbsp;ou&nbsp;substitui&nbsp;um&nbsp;cliente&nbsp;(indexado&nbsp;por&nbsp;``cliente.id``).</span></dd></dl>
+
+<dl><dt><a name="RepositorioMemoria-todos"><strong>todos</strong></a>(self)</dt><dd><span class="code">Retorna&nbsp;todos&nbsp;os&nbsp;clientes&nbsp;na&nbsp;ordem&nbsp;de&nbsp;inserção.</span></dd></dl>
+
+<hr>
+Data descriptors defined here:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">dictionary&nbsp;for&nbsp;instance&nbsp;variables</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">list&nbsp;of&nbsp;weak&nbsp;references&nbsp;to&nbsp;the&nbsp;object</span></dd>
+</dl>
+</td></tr></table></td></tr></table>
+</body></html>

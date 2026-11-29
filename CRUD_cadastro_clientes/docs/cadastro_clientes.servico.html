@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module cadastro_clientes.servico</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="cadastro_clientes.html" class="white">cadastro_clientes</a>.servico</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:/home/claude/cadastro-clientes/cadastro_clientes/servico.py">/home/claude/cadastro-clientes/cadastro_clientes/servico.py</a></td></tr></table>
+    <p><span class="code">Serviço&nbsp;de&nbsp;cadastro&nbsp;de&nbsp;clientes&nbsp;(operações&nbsp;do&nbsp;CRUD).</span></p>
+<p>
+<table class="section">
+<tr class="decor index-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Classes</strong></td></tr>
+    
+<tr><td class="decor index-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl>
+<dt class="heading-text"><a href="builtins.html#object">builtins.object</a>
+</dt><dd>
+<dl>
+<dt class="heading-text"><a href="cadastro_clientes.servico.html#CadastroClientes">CadastroClientes</a>
+</dt></dl>
+</dd>
+</dl>
+ <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="CadastroClientes">class <strong>CadastroClientes</strong></a>(<a href="builtins.html#object">builtins.object</a>)</td></tr>
+    
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code"><a href="#CadastroClientes">CadastroClientes</a>(repositorio=None)<br>
+&nbsp;<br>
+Regras&nbsp;de&nbsp;negócio&nbsp;do&nbsp;CRUD&nbsp;de&nbsp;clientes.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;repositorio:&nbsp;Armazenamento&nbsp;a&nbsp;usar.&nbsp;Por&nbsp;padrão,&nbsp;um<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:class:`RepositorioMemoria`&nbsp;novo.<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn">Methods defined here:<br>
+<dl><dt><a name="CadastroClientes-__init__"><strong>__init__</strong></a>(self, repositorio=None)</dt><dd><span class="code">Initialize&nbsp;self.&nbsp;&nbsp;See&nbsp;help(type(self))&nbsp;for&nbsp;accurate&nbsp;signature.</span></dd></dl>
+
+<dl><dt><a name="CadastroClientes-atualizar"><strong>atualizar</strong></a>(self, id_cliente, nome=None, cpf=None, email=None)</dt><dd><span class="code">Atualiza&nbsp;os&nbsp;dados&nbsp;de&nbsp;um&nbsp;cliente&nbsp;existente.<br>
+&nbsp;<br>
+Apenas&nbsp;os&nbsp;argumentos&nbsp;informados&nbsp;(diferentes&nbsp;de&nbsp;``None``)&nbsp;são&nbsp;alterados.<br>
+Se&nbsp;algum&nbsp;dado&nbsp;novo&nbsp;for&nbsp;inválido,&nbsp;nada&nbsp;é&nbsp;alterado.<br>
+&nbsp;<br>
+Raises:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;ClienteNaoEncontradoError:&nbsp;Se&nbsp;o&nbsp;id&nbsp;não&nbsp;existir.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;DadosInvalidosError:&nbsp;Se&nbsp;algum&nbsp;dado&nbsp;novo&nbsp;for&nbsp;inválido.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;CpfDuplicadoError:&nbsp;Se&nbsp;o&nbsp;novo&nbsp;CPF&nbsp;pertencer&nbsp;a&nbsp;outro&nbsp;cliente.</span></dd></dl>
+
+<dl><dt><a name="CadastroClientes-criar"><strong>criar</strong></a>(self, nome, cpf, email)</dt><dd><span class="code">Cadastra&nbsp;um&nbsp;novo&nbsp;cliente.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;nome:&nbsp;Nome&nbsp;completo.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;cpf:&nbsp;CPF&nbsp;válido&nbsp;(com&nbsp;ou&nbsp;sem&nbsp;máscara).<br>
+&nbsp;&nbsp;&nbsp;&nbsp;email:&nbsp;E-mail&nbsp;válido.<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;O&nbsp;:class:`Cliente`&nbsp;cadastrado,&nbsp;já&nbsp;com&nbsp;``id``.<br>
+&nbsp;<br>
+Raises:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;DadosInvalidosError:&nbsp;Se&nbsp;algum&nbsp;dado&nbsp;for&nbsp;inválido.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;CpfDuplicadoError:&nbsp;Se&nbsp;já&nbsp;existir&nbsp;cliente&nbsp;com&nbsp;o&nbsp;mesmo&nbsp;CPF.</span></dd></dl>
+
+<dl><dt><a name="CadastroClientes-listar"><strong>listar</strong></a>(self)</dt><dd><span class="code">Retorna&nbsp;todos&nbsp;os&nbsp;clientes,&nbsp;na&nbsp;ordem&nbsp;de&nbsp;cadastro.</span></dd></dl>
+
+<dl><dt><a name="CadastroClientes-obter"><strong>obter</strong></a>(self, id_cliente)</dt><dd><span class="code">Busca&nbsp;um&nbsp;cliente&nbsp;pelo&nbsp;identificador.<br>
+&nbsp;<br>
+Raises:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;ClienteNaoEncontradoError:&nbsp;Se&nbsp;o&nbsp;id&nbsp;não&nbsp;existir.</span></dd></dl>
+
+<dl><dt><a name="CadastroClientes-remover"><strong>remover</strong></a>(self, id_cliente)</dt><dd><span class="code">Remove&nbsp;um&nbsp;cliente&nbsp;do&nbsp;cadastro.<br>
+&nbsp;<br>
+Raises:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;ClienteNaoEncontradoError:&nbsp;Se&nbsp;o&nbsp;id&nbsp;não&nbsp;existir.</span></dd></dl>
+
+<hr>
+Data descriptors defined here:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">dictionary&nbsp;for&nbsp;instance&nbsp;variables</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">list&nbsp;of&nbsp;weak&nbsp;references&nbsp;to&nbsp;the&nbsp;object</span></dd>
+</dl>
+</td></tr></table></td></tr></table>
+</body></html>
